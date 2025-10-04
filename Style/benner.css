@@ -1,0 +1,42 @@
+.benner{
+    height: 95vh;
+    background-image: url("../assets/images/demon.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+}
+.benner>.opacity{
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 95vh;
+    background-color:rgba(0, 0, 0,0.337);
+    position: absolute;
+    
+}
+@media(max-width:575.98px){
+    .title_benner{
+        font-size: 60px !important;
+    }
+    .benner{
+        height: 92vh;
+    }
+}
+@media(max-width:575.98px){
+    .title_benner{
+        font-size: 70px !important;
+    }
+    .benner{
+        height: 50vh;
+    }
+}
+@media(max-width:992px){
+    .title_benner{
+        font-size: 80px !important;
+    }
+    .benner{
+        height: 90vh;
+    }
+}
